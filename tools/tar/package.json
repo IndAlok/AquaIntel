@@ -1,0 +1,9 @@
+{
+  "name": "tar-for-expo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "tar-8": "npm:tar@^8.2.5"
+  }
+}
