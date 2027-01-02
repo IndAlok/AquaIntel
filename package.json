@@ -65,6 +65,7 @@
     "react-native-web": "^0.21.0",
     "react-native-worklets": "^0.5.1",
     "react-refresh": "^0.18.0",
+    "tar": "file:tools/tar",
     "typescript": "^5.3.0",
     "victory-native": "^36.9.2"
   },
@@ -83,6 +84,8 @@
     "send": "^0.19.0",
     "minimatch@^9": "^11.0.8",
     "minimatch@^10": "^11.0.8",
+    "glob@^13": "^15.0.21",
+    "tar": "$tar",
     "@expo/metro": {
       "metro": "^0.83.8",
       "metro-core": "^0.83.8",
